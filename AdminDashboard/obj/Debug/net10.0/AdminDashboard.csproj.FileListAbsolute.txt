@@ -72,3 +72,4 @@ C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\AdminDashboard\obj\Debug\ne
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\AdminDashboard\obj\Debug\net10.0\AdminDashboard.pdb
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\AdminDashboard\obj\Debug\net10.0\AdminDashboard.genruntimeconfig.cache
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\AdminDashboard\obj\Debug\net10.0\ref\AdminDashboard.dll
+C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\AdminDashboard\obj\Debug\net10.0\AdminDashboard.sourcelink.json

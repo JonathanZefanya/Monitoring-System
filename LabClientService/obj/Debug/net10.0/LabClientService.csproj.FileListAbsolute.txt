@@ -47,3 +47,4 @@ C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\LabClientService\obj\Debug\
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\LabClientService\obj\Debug\net10.0\LabClientService.pdb
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\LabClientService\obj\Debug\net10.0\LabClientService.genruntimeconfig.cache
 C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\LabClientService\obj\Debug\net10.0\ref\LabClientService.dll
+C:\Users\Jonathan Zefanya\Dokumen\manajemen-aset-lab\LabClientService\obj\Debug\net10.0\LabClientService.sourcelink.json

@@ -7,7 +7,7 @@
         x:Class="AdminDashboard.Views.MainWindow"
         x:DataType="vm:MainWindowViewModel"
         Icon="/Assets/avalonia-logo.ico"
-        Title="Lab Monitor Admin - Institut Teknologi Indonesia"
+        Title="Monitor Admin"
         Background="#FAFAFA">
 
     <Design.DataContext>
